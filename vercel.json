@@ -1,0 +1,8 @@
+{
+    "rewrites": [
+      {
+        "source": "/api/(.*)",
+        "destination": "https://myportfolio-ejs9.onrender.com"
+      }
+    ]
+  }
